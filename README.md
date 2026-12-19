@@ -8,6 +8,14 @@ Scenario-planning **Marketing Mix Modeling (MMM)** budget optimizer comparing a 
 
 > **Note:** Uses 100% synthetic channel parameters (`data/sample_channels.csv`) — no proprietary or client data is included.
 
+## Benchmark & Saturation Charts
+
+![Optimizer Benchmark](docs/optimizer_benchmark.png)
+
+![Channel Saturation Curves](docs/channel_saturation_curves.png)
+
+See [docs/METHODOLOGY.md](docs/METHODOLOGY.md) for the Adstock/Hill math, KKT optimality intuition behind `Adaptive-mROI`, and Monte Carlo risk formulation. Regenerate charts anytime with `PYTHONPATH=src python3 scripts/generate_charts.py`.
+
 ## Architecture
 
 ```mermaid
