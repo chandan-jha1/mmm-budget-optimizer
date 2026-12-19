@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmm-budget-optimizer"
+version = "0.1.0"
+description = "Marketing Mix Modeling response curves (Adstock + Hill saturation), adaptive mROI grid-search optimizer benchmarked vs. SLSQP/COBYLA, and Monte Carlo risk analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Chandan Jha"}]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mmm-benchmark = "mmm_optimizer.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
