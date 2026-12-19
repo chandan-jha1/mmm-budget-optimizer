@@ -20,7 +20,7 @@ Under concave/near-concave separable returns with box constraints ($l_i \le x_i 
 2. Allocate remaining budget in shrinking step sizes to the feasible channel with the highest marginal ROI.
 3. Run pairwise marginal swap sweeps to tighten KKT alignment between under-invested and over-invested interior channels.
 
-On our 8-channel synthetic benchmark, this reaches parity with `SLSQP` and `COBYLA` in **~2.7 ms** (5–45× faster).
+On the 8-channel synthetic benchmark here, this reaches parity with `SLSQP` and `COBYLA` in ~2.7 ms (5x to 45x faster).
 
 ## 3. Monte Carlo Uncertainty Quantification
 
